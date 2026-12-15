@@ -1,4 +1,4 @@
-# Sidewalk Robot Navigation with ViNT
+# Vision-Based Autonomous Robot Navigation
 
 I fine-tuned a pretrained Vision Navigation Transformer (ViNT) to guide a delivery robot along sidewalks in a 3D Gaussian Splatting simulator. On the course's **53-route development benchmark**, my final ONNX model completed **11 routes (20.75%)**, up from **5 (9.43%)** for pretrained ViNT. Routes involving collisions fell from **22 to 13**.
 
